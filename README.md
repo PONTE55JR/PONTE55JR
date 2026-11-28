@@ -53,19 +53,6 @@
 </div>
 
 ###
-
-<h3 data-importer="text" align="left">🔥   Game:</h3>
-
-###
-
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PONTE55JR/PONTE55JR/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PONTE55JR/PONTE55JR/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/PONTE55JR/PONTE55JR/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
-
-###
-
 <!--
 **PONTE55JR/PONTE55JR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
